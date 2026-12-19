@@ -23,7 +23,7 @@ async function init() {
 }
 async function refresh() {
   customers = await db.select("SELECT * FROM customers ORDER BY name");
-  reservations = await db.select("SELECT r.*, c.name customer_name, COALESCE((SELECT SUM(amount) FROM deposits d WHERE d.reservation_id=r.id),r.deposit) paid FROM reservations r JOIN customers c ON c.id=r.customer_id ORDER BY r.date DESC");
+  reservations = await db.select("SELECT r.*, c.name customer_name, IFNULL((SELECT SUM(amount) FROM deposits d WHERE d.reservation_id=r.id),0) paid FROM reservations r JOIN customers c ON c.id=r.customer_id ORDER BY r.date DESC");
   loads = await db.select("SELECT l.*, c.name customer_name FROM loads l JOIN customers c ON c.id=l.customer_id ORDER BY l.date DESC");
 }
 function shell() {
