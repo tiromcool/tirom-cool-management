@@ -2,7 +2,10 @@ name: ساخت نسخه ویندوز
 on:
   workflow_dispatch:
   push:
-    tags: ["v*"]
+    branches:
+      - main
+    tags:
+      - "v*"
 permissions:
   contents: write
 jobs:
