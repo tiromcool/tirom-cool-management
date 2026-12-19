@@ -19,6 +19,8 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: نصب وابستگی‌ها
         run: npm install
+      - name: بررسی و ساخت رابط کاربری
+        run: npm run build
       - name: ساخت نصب‌کننده ویندوز
         run: npm run tauri:build
       - name: بارگذاری فایل نصب
