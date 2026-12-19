@@ -5,6 +5,6 @@
   "identifier": "ir.tiromcool.management",
   "build": { "beforeDevCommand": "npm run dev", "devUrl": "http://localhost:1420", "beforeBuildCommand": "npm run build", "frontendDist": "../dist" },
   "app": { "windows": [{ "title": "مدیریت سردخانه تیروم", "width": 1440, "height": 900, "minWidth": 1100, "minHeight": 700, "center": true }], "security": { "csp": null } },
-  "bundle": { "active": true, "targets": ["nsis"], "category": "Business", "shortDescription": "سامانه مدیریت سردخانه تیروم", "longDescription": "مدیریت مشتریان، رزرو، بیعانه و بارگیری سردخانه کیوی", "windows": { "nsis": { "displayLanguageSelector": false, "languages": ["Persian"], "installMode": "currentUser" } } },
+  "bundle": { "active": true, "targets": ["nsis"], "category": "Business", "shortDescription": "سامانه مدیریت سردخانه تیروم", "longDescription": "مدیریت مشتریان، رزرو، بیعانه و بارگیری سردخانه کیوی", "windows": { "nsis": { "displayLanguageSelector": false, "installMode": "currentUser" } } },
   "plugins": { "sql": { "preload": ["sqlite:tirom.db"] } }
 }
