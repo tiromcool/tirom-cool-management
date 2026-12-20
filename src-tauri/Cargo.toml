@@ -1,7 +1,7 @@
 [package]
 name = "tirom-cool-management"
-version = "1.0.0"
-description = "سامانه مدیریت سردخانه تیروم"
+version = "1.0.1"
+description = "سیستم مدیریت سعیدپروانه"
 authors = ["TIROM COOL"]
 edition = "2021"
 
